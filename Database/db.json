@@ -1,0 +1,32 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Essence Mascara Lash Princess",
+      "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+      "category": "beauty",
+      "price": 9.99
+    },
+    {
+      "id": "2",
+      "title": "Lash Princess",
+      "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+      "category": "beauty",
+      "price": 9.99
+    },
+    {
+      "title": "more producters",
+      "description": "this is mine",
+      "category": "toys",
+      "price": "1000",
+      "id": "z2NmiwRkPAoSEuxWfEaeT"
+    },
+    {
+      "title": "mangosesss",
+      "description": "yami",
+      "category": "health",
+      "price": "1000",
+      "id": "Yupuo_MXaBdq4K4qcuzdJ"
+    }
+  ]
+}
